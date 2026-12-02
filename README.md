@@ -1,5 +1,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24615145.svg)](https://doi.org/10.5281/zenodo.24615145)
 
+> **This repository is archived (read-only) and kept so existing links keep working. This result and all my other results are now collected in [math-research](https://github.com/arunsahabytes/math-research/tree/main/mycielski-semi-transitive).**
+
 # A short proof of the Kitaev–Pyatkin conjecture on semi-transitivity of generalized Mycielski graphs
 
 Paper and verification code for a proof of **Conjecture 8 of Kitaev and Pyatkin** (*Discuss. Math. Graph Theory* 45(4), 2025, 1157–1162):
